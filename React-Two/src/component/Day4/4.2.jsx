@@ -213,7 +213,7 @@ function Counter() {
 
 
     const Characterscount = text.length;
-    const remaining = 100 - text.length;
+    const remaining = 100 - Characterscount;
 
     return (
         <div className="container">

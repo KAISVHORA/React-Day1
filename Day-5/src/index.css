@@ -1,0 +1,29 @@
+
+.containers{
+  max-width:80%;
+  margin:20px auto;
+}
+.title-topic{
+  font-size: 30px;
+}
+.name-card{
+  background-color: orangered;
+  width:800px;
+  margin: 30px auto ;
+  padding:10px;
+  border-radius: 10px;
+  color: rgb(255, 241, 235);
+  text-align: center;
+  
+}
+.name-card span{
+  font-size: 20px;
+}
+
+button{
+  padding:10px;
+  border-radius: 10px;
+  border: 2px solid blue;
+  font-weight: 500;
+  cursor:pointer;
+}

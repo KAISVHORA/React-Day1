@@ -1,0 +1,19 @@
+
+
+.Product-grop{
+    background-color: rgb(255, 241, 235);
+    border-radius: 10px;
+    border: 2px solid orangered;
+    text-align: center;
+}
+.two-cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:50%;
+    margin: 20px auto;
+    background-color: rgb(193, 193, 255);
+    border-radius: 10px;
+    border: 2px solid blue;
+    padding:10px;
+}
