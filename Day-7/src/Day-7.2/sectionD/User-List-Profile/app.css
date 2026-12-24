@@ -1,0 +1,30 @@
+.containers {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.navbar a {
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+}
+
+.navbar a.active {
+    font-weight: 700;
+    border-bottom: 2px solid rgb(232, 187, 7);
+    color: rgb(232, 187, 7);
+}
+
+.navbar,
+.footer {
+    background-color: #ee0a0a;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 10px;
+}

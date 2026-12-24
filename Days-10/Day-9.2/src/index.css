@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --border-bg-dark:#111827;
+}
+
+:root[data-theme="dark"] {
+  --bg: #111827;
+  --text: #f9fafb;
+}
+
+.container-Bg{
+  /* max-width: 80%;
+  margin: auto; */
+  background: var(--bg);
+  color: var(--text);
+  width: 80%;
+  height: 70vh;
+  padding:20px;
+  border-radius: 10px;
+  border:2px solid var(--border-bg-dark);
+}
