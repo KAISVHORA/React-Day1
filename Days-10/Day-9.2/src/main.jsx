@@ -1,0 +1,19 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import { BrowserRouter } from 'react-router-dom'
+import { ThemeProvider } from './ThemeContext/context/ThemeContext.jsx'
+import { FavouritesProvider } from './FavouritesContext/context/FavouritesContext.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BrowserRouter>
+      <ThemeProvider>
+        <FavouritesProvider>
+          <App />
+        </FavouritesProvider>
+      </ThemeProvider>
+    </BrowserRouter>
+  </StrictMode>
+)
